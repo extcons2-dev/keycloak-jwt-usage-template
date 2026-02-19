@@ -1,2 +1,2 @@
-# keycloack-jwt-usage-template
-python template of keycloack usage for jwt offline authentication
+# keycloak-jwt-usage-template
+python template of keycloak usage for jwt offline authentication
